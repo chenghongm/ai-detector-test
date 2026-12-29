@@ -15,6 +15,7 @@ This is a small test on my own writing. It does not measure how accurate these t
 | `answer_key.json` | Which text is which. The models never saw this |
 | `detector_scans.csv` | Results from the ZeroGPT, Pangram and GPTZero websites, copied by hand |
 | `results/` | All 234 API answers, as `.csv`, `.json` and a `.txt` summary |
+| `figures/` | The three charts in the article, and the script that draws them |
 | `run_judges.py`, `run_chinese.py`, `llm_callers.py` | The scripts |
 
 The article counts 19 English texts. The 19th is a cleaned-up version of `text_18`, scanned only on ZeroGPT, so it is in `detector_scans.csv` but not in `texts/`.
