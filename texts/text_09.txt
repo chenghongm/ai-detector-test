@@ -1,0 +1,20 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+How were their goals achieved?
+
+22nd Century Songzhi Robot Factory: There are at least two Doraemon products in this book. One is Doraemon, a defective product, who takes care of Nobita; the other is its sister Dorami, who is a normal product and takes care of Shixiu; they all completed the task perfectly and achieved the goal. Just imagine if the two products were swapped, could they still achieve their goals? It is indeed mentioned in the book that after Nobita and Doraemon quarreled, Shixiu tried to exchange Doraemon for Nobita, and everything turned out fine, but Nobita resolutely chose Doraemon; what about Shixiu, can he adapt to Doraemon's not-so-high IQ? In the language of the market, they found the right customers respectively.
+
+Shixiu: the Principal (client/administrator). He spent money and set KPIs. However, the author does not attribute the achievement of this goal to Tinker Bell. On the contrary, what the author points out through Shizuka's father is not how powerful a person Nobita has become, but the quality he has always had - "hoping for others to be happy and feeling sad for others' misfortunes."
+
+Nobita: the End User (end user) Similarly, he also achieved the goal given by Shi Xiu, but he did nothing and even relied on Tinkerbell for a time. But because Tinkerbell didn't have enough IQ to plan for him, do what he should have done for him, and gave him enough space to grow into himself. He can be himself because Tinker Bell has no paternalistic requirements, but gives him enough emotional support, accompanies him, cries with him, laughs with him, plays with him, and takes risks with him. With today’s educational concepts, this is a kind of free-range education

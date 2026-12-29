@@ -1,0 +1,24 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+The 22nd Century Matsushiba Robot Factory
+
+As far as we know, there are at least two products of this kind in the manga. One is Doraemon, a defective one, taking care of Nobita. The other one is his younger sister Dorami, a normal one, taking care of Sewashi. Both of them finished their tasks perfectly and achieved their goals. However, imagine that, if we switch these two products, would they still be able to achieve their goals? Actually, the author did mention that once Nobita had a fight with Doraemon, Sewashi tried to replace Doraemon with Dorami. The result was pretty good, however, Nobita still chose Doraemon without hesitation. How about Sewashi? Would he be able to get used to Doraemon's not so high IQ? In marketing terms, both of them found their right customers.
+
+Sewashi, the Principal
+
+He paid the money, set the KPI. However, the author didn't give the credit of achieving this goal to Doraemon. On the contrary, through Shizuka's father, the author pointed out that it was not because Nobita became someone so capable, but something he was born with, the ability to feel happy for other people's happiness and feel sad for other people's misfortune.
+
+Nobita, the End User
+
+Same here, he achieved the goal given by Sewashi. However, he did nothing, he was even dependent on Doraemon for a while. But simply because Doraemon was not smart enough to plan for him, to do whatever Nobita was supposed to do himself, it gave Nobita enough room to grow, to be himself. He was able to be himself because Doraemon didn't have those expectations from him as a parent would have, instead, it supported him emotionally, kept him company, cried together, laughed together, played together, went on adventures together. In today's education terminology, this is a kind of free-range parenting.

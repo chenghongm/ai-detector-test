@@ -1,0 +1,20 @@
+{
+ "text_01": "5_my_section3.txt",
+ "text_02": "6_my_section3_raw.txt",
+ "text_03": "8_human_ftc_2016.txt",
+ "text_04": "7_human_nih_2016.txt",
+ "text_05": "2_intro_v2.txt",
+ "text_06": "1_intro_v1.txt",
+ "text_07": "9_human_nasa_2017.txt",
+ "text_08": "3_google_fluent.txt",
+ "text_09": "4_google_literal.txt",
+ "text_10": "14_gpt_section3_v2.txt",
+ "text_11": "11_claude_section3_v1.txt",
+ "text_12": "13_gpt_section3_v1.txt",
+ "text_13": "12_claude_section3_v2.txt",
+ "text_14": "15_google_image.txt",
+ "text_15": "16_google_fluent_first.txt",
+ "text_16": "17_google_fluent_errors.txt",
+ "text_17": "18_gpt_section2.txt",
+ "text_18": "19_claude_section2_slips.txt"
+}

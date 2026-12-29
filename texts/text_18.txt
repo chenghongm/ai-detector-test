@@ -1,0 +1,16 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+Matsushiba Robot Factory: As far as we know, there are at least two robot cats in this story. One is Doraemon, a defective product, taking care of Nobita. The other is its little sister Dorami, a normal product, taking care of Sewashi. Both of them finished their task perfectly. But imagine that, if we switch these two products, are they still able to achieve the goal? The story did mention that, after Nobita had a fight with Doraemon, Sewashi tried to replace it with Dorami. Dorami did a good job, no doubt, but Nobita still chose Doraemon. How about Sewashi? Would he be satisfied with a Doraemon that is not so smart? In the language of market, each of them found the right customer.
+Sewashi, the Principal: He paid the money and set the KPI. However, the author did not give the credit to Doraemon. From the words of Shizuka's father, Nobita did not become someone great, he was just born with it: he feels happy for other people's happiness, and sad for other people's misfortune.
+Nobita, the End User: Same here, he achieved the goal from Sewashi, but he did nothing, even relied on Doraemon for a while. But wait, Doraemon is not smart enough to plan for him, or do the things he should do by himself. So Nobita got enough room to grow and be himself. Doraemon never pushed him like a parent does. It just supported him emotionally, stayed with him, cried together, laughed together, played together, and went on adventures together. In today's view of education, this is kind of free-range.

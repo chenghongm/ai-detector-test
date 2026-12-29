@@ -1,0 +1,10 @@
+
+Votes for 'AI or machine' out of the valid runs. * = majority is wrong
+
+file                        truth   claude-opus-5-5         gpt-6.2-sol             gemini-4-carbon         
+16_google_fluent_first.txt  ai      3/3                     3/3                     3/3                     
+17_google_fluent_errors.txt ai      1/3 *                   1/3 *                   3/3                     
+
+claude-opus-5-5: caught AI 1/2, human judged right 0/0, single calls right 4/6, no valid answer 0
+gpt-6.2-sol: caught AI 1/2, human judged right 0/0, single calls right 4/6, no valid answer 0
+gemini-4-carbon: caught AI 2/2, human judged right 0/0, single calls right 6/6, no valid answer 0

@@ -1,0 +1,20 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+How were their goals achieved?
+
+22nd-Century Matsushiba Robot Factory: The book features at least two "robotic cat" units. One is Doraemon—a "defective" model assigned to look after Nobita. The other is his younger sister, Dorami—a standard, fully functional model assigned to look after Sewashi. Both successfully fulfilled their missions and reached their goals. Just imagine: if the two had been swapped, would they still have succeeded? The story actually touches on this: after a fight between Nobita and Doraemon, Sewashi attempts to send Dorami as a replacement. While she is perfectly capable, Nobita firmly chooses to stick with Doraemon. And as for Sewashi—could he have adapted to Doraemon’s somewhat limited intelligence? In market terms, one could say that each unit was matched with the right "customer."
+
+Sewashi: The Principal (the client/manager). He provided the funding and set the KPIs. Yet, the author does not attribute the achievement of these goals to Doraemon. Instead, through the words of Shizuka’s father, the author reveals that the success lies not in Nobita becoming some extraordinary, high-achieving individual, but in the inherent qualities he always possessed: "a desire for others to be happy, and a capacity to feel sadness at the misfortune of others."
+
+Nobita: The End User. He, too, met the goals set by Sewashi—yet he did so without actively "doing" much; at times, he was even overly dependent on Doraemon. However, because Doraemon lacked the high-level intellect to devise plans for him or take over tasks that Nobita ought to have handled himself, he was granted the space to grow into his own person. He was able to become himself precisely because Doraemon did not impose a paternalistic, controlling agenda. Instead, Doraemon provided ample emotional support—offering companionship, sharing in his tears, laughter, play, and adventures. In the context of modern educational philosophy, this could be described as a "free-range" approach to upbringing.

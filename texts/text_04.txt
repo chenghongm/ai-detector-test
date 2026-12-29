@@ -1,0 +1,20 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+Want the secret to living a longer and healthier life? Scientists have found ways to prolong the healthy lifespans of worms, mice, and even monkeys. Their work has revealed exciting new clues about the biology of aging. But solid evidence still shows that the best way to boost the chance of living a long and active life is to follow the advice you likely heard from your parents: eat well, exercise regularly, get plenty of sleep, and stay away from bad habits.
+
+People born in the U.S. today can expect to live to an average age of about 79. A century ago, life expectancy was closer to 54. “We’ve had a significant increase in lifespan over the last century,” says Dr. Marie Bernard, deputy director of NIH’s National Institute on Aging. “Now if you make it to age 65, the likelihood that you’ll make it to 85 is very high. And if you make it to 85, the likelihood that you’ll make it to 92 is very high. So people are living longer, and it’s happening across the globe.”
+
+Older people tend to be healthier nowadays, too. Research has shown that healthful behaviors can help you stay active and healthy into your 60s, 70s, and beyond. In fact, a long-term study of Seventh-day Adventists—a religious group with a generally healthy lifestyle—shows that they tend to remain healthier into old age. Their life expectancy is nearly 10 years longer on average than most Americans. The Adventists’ age-enhancing behaviors include regular exercise, a vegetarian diet, avoiding tobacco and alcohol, and maintaining a healthy weight.
+
+“If I had to rank behaviors in terms of priority, I’d say that exercise is the most important thing associated with living longer and healthier,” says Dr. Luigi Ferrucci, an NIH geriatrician who oversees research on aging and health. “Exercise is especially important for lengthening active life expectancy, which is life without disease and without physical and mental/thinking disability.”

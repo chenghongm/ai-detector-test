@@ -1,0 +1,16 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+From result only, yes, because every stackholder’s goal got achieved, even though there is a tiny inperfection, that is Nobita developed a mild but manageable attachment to Doraemon. From the view of alignment, this kind of human-AI mode is successful no doubt. However, imagine that, if Doraemon is a superintelligent robot that with High-IQ, good at planning, setting goal, can done every task we assign to it, and try to please us all the time,would it still satify to support Nobita emotionally, would it still allow Nobita just be whatever he is, do whatever he want to do? would it not fill up all Nobita spare time with ambition plan? From the other side, if Nobita easily got everything from Doreamon, would he still satify to be himself, still have room to grow?
+
+Based on how we interact with AI today, I think it is unlikely. With a single ambigurous prompt, AI are able to finish what we want and even beyond what we ask. All thinking, planning, design, and trade-off in the middle originally belong to us are gone. Let us not mention taste here, we got what we ask just in a couple second - the feeling of extremely high pleasu and the hallucination of we are capable make us not able to resist to it. But wait, do we still have room to grow? Maybe someone would argut that, no, we still have, what we need to think is different. Yes, we stil can deceive ourself by saying, we are do architect, doing harness, AI only help us doing those repeating and cubersome work, Don’t forget that, AI is good at thinking. If we already get used to ask help from AI for almost everything, with time goes by, are we still able to tell which decision from us not from AI in architect and design? Are we really still have room to grow?

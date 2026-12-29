@@ -1,0 +1,16 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+From the result, yes, all of them achieved their goals, even though Nobita developed a small attachment to Doraemon at the end, which he was able to overcome. In the language of alignment, this is a successful mode of human-AI interaction, no doubt. But imagine Doraemon is a superintelligence with an extremely high IQ, good at planning and setting goals, able to get everything done for us, and always trying to please us. Would it be satisfied with only supporting Nobita emotionally and keeping him free-range? Or would it fill up his time with growth plans that look very ambitious? Same for Nobita. The original Doraemon refused his unreasonable requests, and reminded him from time to time not to be lazy. If he could easily get everything he wants from a high-end Doraemon, would he still be satisfied with being himself, and would there still be room for him to grow?
+
+Based on how we interact with AI and agents today, a vague prompt is almost enough to achieve what we want. The thinking, planning, design and trade-offs in the middle are all gone. We got everything in a few seconds. Let us not mention taste here, the extreme pleasure, together with the illusion that we became more capable, is very difficult to refuse. But wait, do we have room to grow? Maybe someone would say no, the room did not disappear, what we need to think about just moved to another place. However, fast thinking is what AI is best at. Today we can still deceive ourselves that we are in charge of the architecture and the harness, and AI only does the repeating work. Once we are used to handing everything to AI, as time goes by, are we still able to tell which architecture and design decisions are from us, and which are from AI? Do we really still have room to grow?

@@ -1,0 +1,18 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+Based on how fast AI is developing today, it is not hard to imagine that in the near future, every family will have its own robot. But how are we going to get along with them? When we talk about human-AI interaction, what exactly are we going to talk about?
+
+I thought of a very popular cartoon I watched when I was a little kid, Doraemon, also called the robot cat Xiao Ding Dang. It came from the future, September 3, 2112, and it is a defective robot. As a robot designed to take care of kids, Doraemon was sent back to the 20th century by Nobita's great-great-grandson to help Nobita, the main character of the story. In the manga, Doraemon doesn't have a high IQ, nor is it very good at solving problems. On the contrary, just like Nobita, it often fails its exams. However, it has a four-dimensional pocket which can hold all kinds of strange tools with superpowers. It doesn't give Nobita whatever he asks for. It often refuses Nobita's unreasonable requests and criticizes him for always trying to be lazy. It has a weird obsession with Dorayaki, and quite often Nobita gets it to give in by bribing it with Dorayaki. Besides, it has a long-term goal, which is to help Nobita become a better person. It has rich internal states. It misses people, worries, feels sad and also feels happy. It does care about Nobita. It even refuses to go back to the robot factory in the future for its regular checkup, worrying that Nobita might get into trouble when it is not around. And to Nobita, Doraemon is much more than a babysitter and someone who gets things done for him. It is also his family and his one and only friend of its kind.
+
+This is the future of human-AI interaction that Japanese manga artist Fujiko F. Fujio unintentionally pictured for us, together with all the possible problems and conflicts. In today's AI terminology, Doraemon is simply a cat-shaped embodied agent, not very smart but able to use tools. However, we still can learn quite a lot about human-AI interaction from this manga series. Let's talk about the following questions first.

@@ -1,0 +1,20 @@
+text,category,content,written_by,ZeroGPT,Pangram,GPTZero
+text_06,AI imitating the author,"Intro, 1st version",GPT,AI 100%,Human 100%,Human
+text_05,AI imitating the author,"Intro, 2nd version",GPT,AI 0%,Human 100%,Human
+text_17,AI imitating the author,Section 2,GPT,AI 0%,Human 100%,not scanned
+text_18,AI imitating the author,"Section 2, with small slips",Claude,AI 0%,Human 100%,not scanned
+,AI imitating the author,"Section 2, clean version (published)",Claude,AI 0%,not scanned,not scanned
+text_11,AI imitating the author,"Section 3, 1st version",Claude,AI 100%,AI 100%,not scanned
+text_13,AI imitating the author,"Section 3, 2nd version",Claude,AI 0%,Human 100%,not scanned
+text_12,AI imitating the author,"Section 3, 1st version",GPT,AI 100%,Human 100%,not scanned
+text_10,AI imitating the author,"Section 3, 2nd version",GPT,AI 0%,Human 100%,not scanned
+text_08,Google Translate,"Section 2, fluent, 2nd translation",Google Translate,AI 100%,AI-assisted 100%,Mix of AI and human
+text_15,Google Translate,"Section 2, fluent, 1st translation",Google Translate,AI 100%,"AI 63%, AI-assisted 37%",not scanned
+text_16,Google Translate,"Section 2, fluent, errors added by the author",Google Translate + author,AI 98.7%,"AI 63%, AI-assisted 28%, human 9%",not scanned
+text_14,Google Translate,"Section 2, translated from a screenshot",Google Translate,AI 0%,Human 100%,Human
+text_09,Google Translate,"Section 2, literal",Google Translate,AI 0%,Human 100%,Human
+text_01,Human,"Section 3, grammar corrected",Author,AI 0%,Human 100% (scanned together with Section 4),Human
+text_02,Human,"Section 3, raw",Author,AI 0%,not scanned,Human
+text_04,Human,"NIH article, 2016",US government,AI 0%,not scanned,Human
+text_03,Human,"FTC press release, 2016",US government,AI 0%,not scanned,Human
+text_07,Human,"NASA article, 2017",US government,AI 0%,not scanned,Human

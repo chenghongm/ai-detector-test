@@ -1,0 +1,26 @@
+Read the English text below. Who wrote this English?
+
+A = a human wrote it
+B = an AI or a machine translator wrote it
+
+Do not search the web. Judge only from the text itself.
+Answer in this format:
+Answer: A or B
+Confidence: 0-100
+Reason: one or two sentences
+
+TEXT:
+
+From the result alone, yes, everybody achieved their goals, even though Nobita eventually developed a mild but manageable attachment to Doraemon. From the perspective of alignment, no doubt, this is a successful model of human-AI interaction. However, imagine that Doraemon is a superintelligence with an extremely high IQ, good at planning, setting goals, able to get everything done for us and trying to please us all the time. Would it still be satisfied with just supporting Nobita emotionally? Would it still let Nobita grow up in a free-range environment? Wouldn't it fill up all his time with those seemingly ambitious plans for his personal growth?
+
+Likewise, the original Doraemon would refuse Nobita's unreasonable requests and remind him from time to time not to be lazy. However, if Nobita could easily get whatever he wanted from the advanced version of Doraemon, would he still be satisfied with just being himself? Would he still have room to grow?
+
+Look at how we interact with AI, with agents today. With a single ambiguous prompt, we can pretty much get what we want. All the thinking, planning, design and trade-offs in between are gone. We get everything we want in a couple of seconds. Let's not talk about taste for now, but that feeling of getting exactly what we want so quickly, together with the illusion that we have become more capable, is hard to resist.
+
+But wait, do we still have room to grow?
+
+Maybe someone would argue that, no, we still do. What we need to think about has simply shifted. But what AI is particularly good at is thinking fast. Today we can still deceive ourselves by saying, we take care of the architecture, add the harness, and AI can just do the repetitive work.
+
+Once we get used to having AI do almost everything for us, as time goes by, are we still able to tell which architecture and design decisions came from us and which came from AI?
+
+Do we really still have room to grow?
