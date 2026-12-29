@@ -1,6 +1,6 @@
 # AI detector test
 
-Data for the article [Can AI Detect Text Written by AI?](https://chm1569274.substack.com/p/would-ai-be-able-to-detect-what-text) (English and Chinese, December 2026).
+Data for the article [Can AI Accurately Detect Text Written by AI or Human?](https://chm1569274.substack.com/p/would-ai-be-able-to-detect-what-text) (English and Chinese, December 2026).
 
 The question: when an AI translates my Chinese and imitates how I write English, can AI detectors and frontier models still tell?
 
